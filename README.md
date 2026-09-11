@@ -143,3 +143,11 @@ This program is free software under the **GNU General Public License, version 2
 or later**; see [LICENSE](LICENSE). BOSS/IX is copyright MAI Basic Four, Inc.;
 UNOS is copyright Charles River Data Systems, Inc. This work exists for the
 preservation and study of a machine out of production for roughly forty years.
+
+## Where to look
+
+- <https://github.com/ardiehl/MAI-Basic-Four-System-2000-emulator> - the upstream
+  emulator this forks. Armin Diehl has since integrated this work, so upstream is
+  the place to start today rather than this fork.
+- <http://basicfour.de/download/mai2000/bossix_micropolis_2011.dsk.bz2> - the
+  BOSS/IX disk image.
