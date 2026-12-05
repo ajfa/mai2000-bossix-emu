@@ -151,3 +151,7 @@ preservation and study of a machine out of production for roughly forty years.
   the place to start today rather than this fork.
 - <http://basicfour.de/download/mai2000/bossix_micropolis_2011.dsk.bz2> - the
   BOSS/IX disk image.
+
+## AI assistance
+
+Written with the help of Claude (Anthropic).
